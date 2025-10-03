@@ -1,0 +1,16 @@
+#diccionario de memes
+meme_dict = {
+            "CRINGE": "Algo excepcionalmente raro o embarazoso",
+            "LOL": "Una respuesta común a algo gracioso",
+            "CREEPY": "Cuando algo es aterrador o siniestro",
+            "XD": "Cuando algo resulta muy gracioso"
+            }
+#solicitar la palabra en mayusculas
+word = input("Escribe la palabra en mayusculas:")
+word = word.upper #upper hace la palabara en mayusculas
+#condiciones para escribir la palabra
+if word in meme_dict.keys():
+    print ("Tu palabra significa", meme_dict[word])
+#sino esta la palabra, mostrara en consola:
+else:
+    print ("No tenemos es palabra en nuestra base de datos")
